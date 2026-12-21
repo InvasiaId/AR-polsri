@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 38d828588b09b0b4f85f15065ec27e1e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - bodyTransform: {instanceID: 0}
+  - targetCanvas: {instanceID: 0}
+  - navigationIconSprite: {fileID: 21300000, guid: a8a65eb04944ada4d94d238546dbd66c, type: 3}
+  - navigationActiveSprite: {instanceID: 0}
+  - chevronDownSprite: {instanceID: 0}
+  - closeCancelSprite: {instanceID: 0}
+  - chevronRightSprite: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

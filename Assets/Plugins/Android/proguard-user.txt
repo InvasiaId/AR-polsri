@@ -1,0 +1,7 @@
+-keep class com.timd.arpolsri.unity.UnityBridge { *; }
+-keepclassmembers class com.timd.arpolsri.unity.UnityBridge {
+    public static final com.timd.arpolsri.unity.UnityBridge INSTANCE;
+    public void onMaskotClicked(java.lang.String);
+    public void onUnityRequestedClose();
+}
+-keep class com.unity3d.player.UnityPlayer { *; }
